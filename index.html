@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yarin Ellawendy — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ─── NAVIGATION ─── -->
+  <nav id="navbar">
+    <div class="nav-logo">YE</div>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ─── HERO ─── -->
+  <section id="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Hello, I'm</p>
+      <h1 class="hero-name">Yarin Ellawendy</h1>
+      <h2 class="hero-title">MICT Student &amp; Digital Solutions Builder</h2>
+      <p class="hero-bio">AUC senior specialising in Management of Information &amp; Communication Technology. I build scalable digital solutions at the intersection of business strategy and software engineering.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View My Projects</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-ring">
+        <img src="assets/profile.jpg" alt="Yarin Ellawendy" class="avatar-img" id="profileImg" />
+        <div class="avatar-fallback" id="avatarFallback">YE</div>
+      </div>
+      <div class="floating-badge badge-1"><i class="fas fa-database"></i> SQL</div>
+      <div class="floating-badge badge-2"><i class="fas fa-chart-bar"></i> Power BI</div>
+      <div class="floating-badge badge-3"><i class="fas fa-code"></i> C++</div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section id="about" class="section">
+    <div class="section-inner">
+      <span class="section-label">About Me</span>
+      <h2 class="section-title">Who I Am</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>I'm a <strong>Business Informatics senior at AUC</strong> with a strong foundation in software engineering, data analytics, and systems design. I build scalable digital solutions and am passionate about digital transformation, fintech, and smart systems.</p>
+          <p>My academic journey spans <strong>MIS, Software Engineering, Data Science, Cybersecurity, Finance, and CS</strong> — giving me a unique ability to bridge technical execution with business strategy. I hold an <strong>IBM Career Readiness Certificate</strong> in AI, Data Science &amp; Cybersecurity.</p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num">3.04</span><span class="stat-label">GPA / 4.0</span></div>
+            <div class="stat"><span class="stat-num">6+</span><span class="stat-label">Projects</span></div>
+            <div class="stat"><span class="stat-num">AUC</span><span class="stat-label">Class of 2026</span></div>
+          </div>
+        </div>
+        <div class="about-details">
+          <h3>Quick Details</h3>
+          <ul class="detail-list">
+            <li><i class="fas fa-user"></i> <strong>Name:</strong> Yarin Ellawendy</li>
+            <li><i class="fas fa-envelope"></i> <strong>Email:</strong> yarin@aucegypt.edu</li>
+            <li><i class="fas fa-phone"></i> <strong>Phone:</strong> +20 121 102 0202</li>
+            <li><i class="fas fa-map-marker-alt"></i> <strong>Location:</strong> Cairo, Egypt</li>
+            <li><i class="fas fa-graduation-cap"></i> <strong>Degree:</strong> B.B.A. – MICT</li>
+            <li><i class="fas fa-university"></i> <strong>University:</strong> The American University in Cairo</li>
+            <li><i class="fas fa-certificate"></i> <strong>Cert:</strong> IBM Career Readiness – AI, Data &amp; Cybersecurity</li>
+          </ul>
+          <a href="assets/Yarin_CV2026.pdf" class="btn btn-primary" download>
+            <i class="fas fa-download"></i> Download CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── SKILLS ─── -->
+  <section id="skills" class="section section-alt">
+    <div class="section-inner">
+      <span class="section-label">What I Know</span>
+      <h2 class="section-title">My Skills</h2>
+
+      <div class="skills-tabs">
+        <button class="tab-btn active" data-tab="technical">Technical</button>
+        <button class="tab-btn" data-tab="business">Business</button>
+        <button class="tab-btn" data-tab="soft">Soft Skills</button>
+      </div>
+
+      <div class="tab-content active" id="tab-technical">
+        <div class="skills-grid">
+          <div class="skill-card"><div class="skill-icon"><i class="fas fa-code"></i></div><h4>C++ / Qt</h4><div class="skill-bar"><div class="skill-fill" data-width="78"></div></div></div>
+          <div class="skill-card"><div class="skill-icon"><i class="fas fa-database"></i></div><h4>SQL</h4><div class="skill-bar"><div class="skill-fill" data-width="82"></div></div></div>
+          <div class="skill-card"><div class="skill-icon"><i class="fas fa-chart-pie"></i></div><h4>R / SPSS</h4><div class="skill-bar"><div class="skill-fill" data-width="75"></div></div></div>
+          <div class="skill-card"><div class="skill-icon"><i class="fab fa-html5"></i></div><h4>HTML / CSS</h4><div class="skill-bar"><div class="skill-fill" data-width="72"></div></div></div>
+          <div class="skill-card"><div class="skill-icon"><i class="fas fa-chart-bar"></i></div><h4>Power BI</h4><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></div>
+          <div class="skill-card"><div class="skill-icon"><i class="fab fa-git-alt"></i></div><h4>Git / GitHub</h4><div class="skill-bar"><div class="skill-fill" data-width="76"></div></div></div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-business">
+        <div class="skills-grid">
+          <div class="skill-card"><div class="skill-icon"><i class="fas fa-tasks"></i></div><h4>Agile / Scrum</h4><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+          <div class="skill-card"><div class="skill-icon"><i class="fas fa-project-diagram"></i></div><h4>UML &amp; SDLC</h4><div class="skill-bar"><div class="skill-fill" data-width="85"></div></div></div>
+          <div class="skill-card"><div class="skill-icon"><i class="fas fa-chart-line"></i></div><h4>Financial Analysis</h4><div class="skill-bar"><div class="skill-fill" data-width="80"></div></div></div>
+          <div class="skill-card"><div class="skill-icon"><i class="fas fa-cogs"></i></div><h4>Operations Mgmt</h4><div class="skill-bar"><div class="skill-fill" data-width="78"></div></div></div>
+          <div class="skill-card"><div class="skill-icon"><i class="fas fa-briefcase"></i></div><h4>Business Model Canvas</h4><div class="skill-bar"><div class="skill-fill" data-width="83"></div></div></div>
+          <div class="skill-card"><div class="skill-icon"><i class="fas fa-shield-alt"></i></div><h4>Cybersecurity Basics</h4><div class="skill-bar"><div class="skill-fill" data-width="70"></div></div></div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="tab-soft">
+        <div class="skills-grid">
+          <div class="skill-card"><div class="skill-icon"><i class="fas fa-users"></i></div><h4>Leadership</h4><div class="skill-bar"><div class="skill-fill" data-width="90"></div></div></div>
+          <div class="skill-card"><div class="skill-icon"><i class="fas fa-comments"></i></div><h4>Communication</h4><div class="skill-bar"><div class="skill-fill" data-width="92"></div></div></div>
+          <div class="skill-card"><div class="skill-icon"><i class="fas fa-globe"></i></div><h4>Arabic &amp; English</h4><div class="skill-bar"><div class="skill-fill" data-width="100"></div></div></div>
+          <div class="skill-card"><div class="skill-icon"><i class="fas fa-handshake"></i></div><h4>Cross-cultural Collab</h4><div class="skill-bar"><div class="skill-fill" data-width="88"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── EXPERIENCE / EDUCATION ─── -->
+  <section id="experience" class="section">
+    <div class="section-inner">
+      <span class="section-label">My Journey</span>
+      <h2 class="section-title">Experience &amp; Education</h2>
+      <div class="timeline">
+
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">Sep 2022 – Dec 2026</span>
+            <h3>B.B.A. – Management of Information &amp; Communication Technology</h3>
+            <p class="timeline-place"><i class="fas fa-university"></i> The American University in Cairo (AUC)</p>
+            <p>GPA: 3.04 / 4.0. Coursework spanning MIS, Software Engineering, Data Science, Cybersecurity, Finance, C++/Qt, and Entrepreneurship.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">2023 – Present</span>
+            <h3>Business &amp; Technology Intern</h3>
+            <p class="timeline-place"><i class="fas fa-building"></i> Saudi Hala Group — Automotive Leasing &amp; Mobility</p>
+            <p>Analysed operational workflows, identified automation opportunities in fleet tracking and reporting, and contributed to digital transformation discussions bridging MIS coursework with real enterprise operations.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">2024</span>
+            <h3>IBM Career Readiness Certificate</h3>
+            <p class="timeline-place"><i class="fas fa-certificate"></i> IBM — Foundations in AI, Data Science &amp; Cybersecurity</p>
+            <p>Completed IBM's career readiness programme covering AI fundamentals, data science workflows, and cybersecurity principles.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-date">2022 – Present</span>
+            <h3>Outgoing Global Volunteer — AIESEC</h3>
+            <p class="timeline-place"><i class="fas fa-globe"></i> AIESEC at AUC</p>
+            <p>Recruited and screened candidates for international volunteering programmes at the world's largest youth-led organisation. Conducted interviews assessing cross-cultural readiness.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── PROJECTS (manual cards + GitHub API) ─── -->
+  <section id="projects" class="section section-alt">
+    <div class="section-inner">
+      <span class="section-label">My Work</span>
+      <h2 class="section-title">Projects</h2>
+
+      <!-- Manual highlight cards -->
+      <div class="manual-projects">
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-tag">Software Engineering · 2024–2025</span>
+            <h3>Sehaty — Healthcare Management Platform</h3>
+          </div>
+          <p>Patient-centred platform built on a Node.js microservices architecture with Redis caching, SQL/NoSQL hybrid storage, and Elasticsearch. Supports 10,000+ concurrent users with sub-2s response times and HL7/FHIR compliance for EHR integration.</p>
+          <div class="project-tags">
+            <span>Node.js</span><span>Microservices</span><span>SQL</span><span>Redis</span><span>Agile/Scrum</span><span>UML</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-tag">MIS · 2024–2025</span>
+            <h3>eVisaAssist — Digital Visa Processing System</h3>
+          </div>
+          <p>Redesigned Egypt's airport e-Visa process — eliminating cash-only payments and manual officer checks. Built and deployed a functional prototype on Vercel with form submission, document upload, mock payment, QR code generation, and officer verification portal.</p>
+          <div class="project-tags">
+            <span>Systems Design</span><span>UML</span><span>V0.dev</span><span>Vercel</span><span>Process Modelling</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-tag">MIS · Spring 2025</span>
+            <h3>EcoHotels Energy Management System</h3>
+          </div>
+          <p>Layered EMS + Solar Panel solution for hotel clients. Designed IoT sensor infrastructure, ETL/API integration, and AI/ML BI layer. Built Power BI dashboards tracking real-time KPIs: electricity per room, HVAC usage, solar production vs. consumption, cumulative ROI, and 21.58K kg carbon offset.</p>
+          <div class="project-tags">
+            <span>IoT</span><span>Power BI</span><span>AI/ML Analytics</span><span>Solution Architecture</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-tag">Data Science · 2024</span>
+            <h3>Netflix Dataset Analysis</h3>
+          </div>
+          <p>Analysed 5,283 Netflix titles in R. Produced graphical and numerical summaries — finding TV shows average significantly higher IMDb scores (7.02) than movies (6.27) using histograms, scatterplots, and box plots.</p>
+          <div class="project-tags">
+            <span>R</span><span>Statistical Analysis</span><span>Data Visualisation</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-tag">Computer Science · 2023</span>
+            <h3>Video Game &amp; Event Management System</h3>
+          </div>
+          <p>Multi-level time-travel C++ video game built with Qt and GitHub. Implemented button controls, game logic, UI enhancements, and level-specific graphics from scratch. Developed a companion file-based event management system.</p>
+          <div class="project-tags">
+            <span>C++</span><span>Qt</span><span>GitHub</span><span>OOP</span><span>UI Design</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-header">
+            <span class="project-tag">Finance · 2024–2025</span>
+            <h3>Baker Hughes vs. Schlumberger — Financial Analysis</h3>
+          </div>
+          <p>4-year (2021–2024) comparative financial analysis using real statements. Calculated liquidity, profitability, efficiency, and debt ratios. Identified BKR's net profit margin improvement and benchmarked cash conversion cycle metrics against SLB.</p>
+          <div class="project-tags">
+            <span>Financial Analysis</span><span>Excel</span><span>Ratio Analysis</span><span>Supply Chain</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- GitHub API section -->
+      <div class="github-divider">
+        <span>Also on GitHub</span>
+      </div>
+
+      <div class="github-profile-bar" id="githubProfile">
+        <div class="gh-avatar-wrap"><img id="ghAvatar" src="" alt="" /></div>
+        <div class="gh-info">
+          <h3 id="ghName">Loading...</h3>
+          <p id="ghBio"></p>
+          <div class="gh-stats">
+            <span id="ghRepos"><i class="fas fa-book"></i> — repos</span>
+            <span id="ghFollowers"><i class="fas fa-users"></i> — followers</span>
+          </div>
+        </div>
+        <a id="ghProfileLink" href="#" target="_blank" class="btn btn-outline btn-sm">View GitHub</a>
+      </div>
+
+      <div id="repoGrid" class="repo-grid">
+        <div class="repo-loading"><i class="fas fa-spinner fa-spin"></i> Fetching repositories…</div>
+      </div>
+
+      <div id="repoError" class="repo-error hidden">
+        <i class="fas fa-exclamation-triangle"></i>
+        <p>Could not load GitHub data. Check your username in script.js.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section id="contact" class="section">
+    <div class="section-inner">
+      <span class="section-label">Let's Talk</span>
+      <h2 class="section-title">Contact Me</h2>
+      <div class="contact-grid">
+
+        <div class="contact-info">
+          <p>Interested in collaborating, have an opportunity to share, or just want to connect? Fill out the form and I'll get back to you as soon as possible.</p>
+          <ul class="contact-list">
+            <li><i class="fas fa-envelope"></i> yarin@aucegypt.edu</li>
+            <li><i class="fas fa-phone"></i> +20 121 102 0202</li>
+            <li><i class="fas fa-map-marker-alt"></i> Cairo, Egypt</li>
+          </ul>
+          <div class="social-links">
+            <a href="https://github.com/yarinallawendy" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="mailto:yarin@aucegypt.edu" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="fname">Full Name</label>
+            <input type="text" id="fname" placeholder="John Doe" />
+            <span class="error-msg" id="fnameError"></span>
+          </div>
+          <div class="form-group">
+            <label for="femail">Email Address</label>
+            <input type="email" id="femail" placeholder="john@email.com" />
+            <span class="error-msg" id="femailError"></span>
+          </div>
+          <div class="form-group">
+            <label for="fsubject">Subject</label>
+            <input type="text" id="fsubject" placeholder="Project inquiry…" />
+            <span class="error-msg" id="fsubjectError"></span>
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" rows="5" placeholder="Tell me more…"></textarea>
+            <span class="error-msg" id="fmessageError"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div id="formSuccess" class="form-success hidden">
+            <i class="fas fa-check-circle"></i> Message sent! I'll be in touch soon.
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer>
+    <p>© <span id="year"></span> Yarin Ellawendy. Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <button id="scrollTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
